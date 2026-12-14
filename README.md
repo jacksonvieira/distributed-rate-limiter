@@ -447,7 +447,7 @@ curl -i http://localhost:8080/api/anything
 1. **MVP:** in-memory token bucket ✅, gateway with a single route ✅, README ✅
 2. **Distributed:** Redis implementation with Lua scripts ✅, Testcontainers ✅, Docker Compose with 3 gateway instances behind a load balancer ✅
 3. **More algorithms:** fixed window, sliding window log and sliding window counter; rule configuration in YAML
-4. **Observability:** Micrometer + Prometheus metrics ✅, Grafana dashboard ✅, `X-RateLimit-*` and `Retry-After` headers
+4. **Observability:** Micrometer + Prometheus metrics ✅, Grafana dashboard ✅, `X-RateLimit-*` and `Retry-After` headers ✅
 5. **Dynamic rules:** admin REST API ✅, rules in PostgreSQL with Flyway ✅, hot reload in the gateway ✅
 6. **Resilience:** local fallback when Redis is down ✅, fail-open / fail-closed modes ✅, circuit breaker ✅
 7. **Benchmarks:** published results comparing the algorithms
